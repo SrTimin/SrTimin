@@ -2,7 +2,7 @@
 
 Ingeniería de Ejecución en Computación e Informática (UBB). Disponible para roles remotos o híbridos (Biobío, Chile).
 
-[Portafolio](https://portfolio-matias-bravo.vercel.app/) · [LinkedIn]([TU_URL_DE_LINKEDIN]) · [matias.bravo2102@gmail.com](mailto:matias.bravo2102@gmail.com)
+[Portafolio](https://portfolio-matias-bravo.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/matias-bravo-mendoza-742043452/) · [matias.bravo2102@gmail.com](mailto:matias.bravo2102@gmail.com)
 
 ---
 
